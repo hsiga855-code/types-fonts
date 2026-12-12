@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Types of Fonts: A Complete Guide to Choosing the Right Style</title>
+<meta name="description" content="A complete guide to the types of fonts: serif, sans-serif, script, display, monospaced and decorative, with font pairings, free font sources and selection tips.">
+<style>
+:root{--bg:#f2f7f8;--surface:#fff;--ink:#0f2530;--muted:#51656e;--line:#d9e6ea;--dark:#062e3f;--dark2:#0b4259;--sun:#ffc933;--sky:#1fa7e0;--teal:#0e8a8a;--tint:#e3f3f6;--shadow:0 10px 30px rgba(6,46,63,.09)}
+@media(prefers-color-scheme:dark){:root{--bg:#071a22;--surface:#0e2a37;--ink:#eaf5f8;--muted:#9fbac4;--line:#1d4455;--tint:#133a4b;--shadow:0 10px 30px rgba(0,0,0,.4)}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:17px;width:100%}
+a{color:var(--sky);font-weight:600}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+
+header{position:sticky;top:0;z-index:50;background:var(--dark);border-bottom:3px solid var(--sun);width:100%}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;white-space:nowrap}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.2rem;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--sun);display:grid;place-items:center;font-style:normal;color:var(--dark);font-weight:900;font-family:Georgia,serif}
+nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:#bfdce6;text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 14px;border-radius:8px}
+nav a:hover{background:var(--dark2);color:#fff}
+
+.hero{width:100%;background:radial-gradient(circle at 88% 20%,rgba(31,167,224,.35),transparent 45%),linear-gradient(135deg,var(--dark),#0b5a6b);color:#fff;padding:72px 0 60px}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;max-width:900px;font-weight:800}
+.hero .sub{margin-top:18px;max-width:760px;color:#cfe6ee;font-size:1.1rem}
+.spec{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.spec span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:8px 22px;border-radius:14px;font-size:1.9rem;line-height:1.3}
+
+main{width:100%;padding:48px 0 24px}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:start}
+.toc{position:sticky;top:90px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.toc h2{font-size:1rem;margin-bottom:10px}
+.toc a{display:block;color:var(--muted);text-decoration:none;font-weight:500;font-size:.93rem;padding:6px 0;border-bottom:1px solid var(--line)}
+.toc a:last-child{border:0}
+.toc a:hover{color:var(--teal)}
+article{min-width:0}
+section.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px 36px;margin-bottom:26px;box-shadow:var(--shadow)}
+section.card.intro{border-left:6px solid var(--sun)}
+h2.t{font-size:clamp(1.5rem,3vw,2rem);line-height:1.25;margin-bottom:16px}
+h3{font-size:1.25rem;margin:28px 0 8px;color:var(--teal)}
+p{margin-bottom:16px;max-width:78ch}
+.ex{display:inline-block;background:var(--tint);border:1px solid var(--line);padding:6px 14px;border-radius:10px;margin:0 8px 8px 0;font-size:1.15rem}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.sans{font-family:Arial,Helvetica,sans-serif}
+.script{font-family:"Brush Script MT","Segoe Script",cursive;font-size:1.35rem}
+.disp{font-family:Impact,"Arial Narrow Bold",sans-serif;letter-spacing:.5px}
+.mono{font-family:Consolas,Monaco,"Courier New",monospace}
+.fancy{font-family:Papyrus,fantasy}
+ul.pairs{list-style:none;margin:14px 0 18px;display:grid;gap:10px}
+ul.pairs li{background:var(--tint);border-left:4px solid var(--sky);padding:12px 18px;border-radius:10px}
+.tw{overflow-x:auto;margin:18px 0;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th{background:var(--dark);color:#fff;text-align:left;padding:14px 18px;font-size:.95rem}
+td{padding:13px 18px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:var(--bg)}
+.callout{background:var(--tint);border-left:5px solid var(--sun);padding:16px 20px;border-radius:10px;margin:18px 0}
+.faq details{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:var(--bg)}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--teal);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px;margin:0 0 16px}
+
+footer{width:100%;background:var(--dark);color:#bfdce6;margin-top:30px;border-top:4px solid var(--sun)}
+.fgrid{display:grid;grid-template-columns:2fr 1fr;gap:32px;padding:48px 0 32px}
+footer h2{color:#fff;font-size:1.1rem;margin-bottom:12px}
+footer p{font-size:.95rem}
+.social{display:flex;flex-wrap:wrap;gap:12px}
+.social a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;background:var(--dark2);border:1px solid #1b6580;padding:10px 16px;border-radius:10px}
+.social a:hover{background:var(--sun);border-color:var(--sun);color:var(--dark)}
+.social svg{width:18px;height:18px;fill:currentColor}
+.copy{border-top:1px solid #12526a;padding:18px 0;text-align:center;font-size:.88rem;color:#8fb5c3}
+
+@media(max-width:900px){.layout{grid-template-columns:1fr}.toc{display:none}.fgrid{grid-template-columns:1fr}}
+@media(max-width:600px){body{font-size:16px}.wrap{padding:0 16px}section.card{padding:24px 20px}nav{display:none}.hero{padding:48px 0 44px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top"><i>Aa</i>Typeface Guide</a>
+    <nav aria-label="Main">
+      <a href="#what">What Are Fonts</a>
+      <a href="#types">Font Types</a>
+      <a href="#choose">Choose</a>
+      <a href="#free">Free Fonts</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>Types of Fonts: A Complete Guide to Choosing the Right Style</h1>
+    <p class="sub">Serif, sans-serif, script, display, monospaced and decorative: learn what each style does best and how to pick the right one.</p>
+    <div class="spec" aria-hidden="true"><span class="serif">Aa</span><span class="sans">Aa</span><span class="script">Aa</span><span class="disp">Aa</span><span class="mono">Aa</span></div>
+  </div>
+</div>
+
+<main>
+<div class="wrap layout">
+  <aside class="toc" aria-label="Table of contents">
+    <h2>In this guide</h2>
+    <a href="#what">What Are Fonts?</a>
+    <a href="#types">Main Types of Fonts</a>
+    <a href="#compare">Comparison Table</a>
+    <a href="#choose">How to Choose a Font</a>
+    <a href="#pairing">Font Pairing Ideas</a>
+    <a href="#web">Fonts for Websites</a>
+    <a href="#free">Where to Find Free Fonts</a>
+    <a href="#mistakes">Mistakes to Avoid</a>
+    <a href="#conclusion">Conclusion</a>
+    <a href="#faq">FAQs</a>
+  </aside>
+
+  <article>
+    <section class="card intro">
+      <p>Fonts are an essential part of digital communication and visual design. Whether you are creating a website, designing a logo, preparing a presentation, writing social media posts, or publishing an online article, the font you choose can influence how people understand and experience your content. Different fonts create different impressions, making typography an important part of modern design.</p>
+      <p>Understanding the <a href="https://letrasgamer.com/tipos-de-letras/" target="_blank" rel="noopener">tipos de letras</a> can help you choose the right lettering style for any project. Some fonts look professional and traditional, while others feel modern, creative, playful, or decorative. The right choice can improve readability, establish a visual identity, and make your content more attractive.</p>
+      <p>Today, thousands of fonts are available for personal and professional use. However, selecting one can be confusing, especially when you do not understand the differences between font families. This guide explains the most common font categories, their characteristics, practical uses, and how to choose the best option for your needs.</p>
+    </section>
+
+    <section class="card" id="what">
+      <h2 class="t">What Are Fonts and Why Are They Important?</h2>
+      <p>A font is a particular design of letters, numbers, punctuation marks, and other characters used to display written information. Fonts determine how text looks on a screen, printed page, poster, or other visual material.</p>
+      <p>Typography goes beyond simply selecting attractive letters. It involves arranging text in a way that communicates information clearly and creates a consistent visual experience.</p>
+      <p>For example, a newspaper may use traditional serif typography because it gives the content a familiar editorial appearance. A technology company may choose a clean sans-serif font to create a modern and professional identity. Similarly, a creative brand might use a decorative typeface to express its personality.</p>
+      <p>Fonts are important because they influence readability, visual hierarchy, branding, and the overall appearance of a design. A suitable font can make information easier to understand, while an unsuitable choice may make even excellent content difficult to read.</p>
+    </section>
+
+    <section class="card" id="types">
+      <h2 class="t">Main Types of Fonts Used in Design</h2>
+      <p>Fonts are generally divided into several categories based on their visual characteristics. Each category has its own personality and works better in particular situations.</p>
+
+      <h3>1. Serif Fonts</h3>
+      <p>Serif fonts are recognizable by the small decorative strokes or extensions attached to the ends of certain letters. These details give the characters a traditional and established appearance.</p>
+      <p>Serif typography is commonly associated with newspapers, books, magazines, educational materials, and professional publications. It can create a sense of reliability and sophistication when used appropriately.</p>
+      <p>Popular examples include <span class="ex serif">Times New Roman</span><span class="ex serif">Georgia</span><span class="ex serif">Garamond</span><span class="ex serif">Baskerville</span></p>
+      <p>Serif fonts are particularly useful for editorial designs, formal documents, and brands that want a classic visual identity. However, their suitability for digital screens depends on the specific typeface, size, spacing, and display quality.</p>
+
+      <h3>2. Sans-Serif Fonts</h3>
+      <p>Sans-serif fonts do not have the decorative strokes found in serif typography. Their letters generally have clean and straightforward shapes, making them popular in modern digital design.</p>
+      <p>These fonts are frequently used on websites, mobile applications, advertisements, presentations, and business documents. Their simple appearance can make interfaces feel organized and easy to navigate.</p>
+      <p>Popular sans-serif examples include <span class="ex sans">Arial</span><span class="ex sans">Helvetica</span><span class="ex sans">Roboto</span><span class="ex sans">Open Sans</span><span class="ex sans">Montserrat</span></p>
+      <p>Sans-serif typography works especially well for brands that want a contemporary and approachable identity. It is also a common choice for user interfaces because many sans-serif typefaces remain clear at different screen sizes.</p>
+
+      <h3>3. Script Fonts</h3>
+      <p>Script fonts imitate handwritten or calligraphic lettering. Their characters may connect to one another or feature flowing strokes that create an elegant appearance.</p>
+      <p>These fonts are often used for invitations, greeting cards, wedding designs, product packaging, signatures, and creative branding.</p>
+      <p>Examples include <span class="ex script">Pacifico</span><span class="ex script">Great Vibes</span><span class="ex script">Dancing Script</span><span class="ex script">Allura</span></p>
+      <p>Script fonts can make a design feel personal and artistic. However, heavily decorative scripts may become difficult to read when used in long paragraphs or at small sizes. They are generally more effective for short titles, names, and decorative text.</p>
+
+      <h3>4. Display Fonts</h3>
+      <p>Display fonts are designed to attract attention rather than present large amounts of ordinary reading material. They often have unusual shapes, bold structures, creative proportions, or distinctive decorative elements.</p>
+      <p>You can find display typography in posters, banners, advertisements, event graphics, gaming designs, and website headings.</p>
+      <p>Examples include <span class="ex disp">Bebas Neue</span><span class="ex disp">Impact</span><span class="ex disp">Anton</span><span class="ex disp">Abril Fatface</span></p>
+      <p>A display font can help a headline become the visual center of a design. Since these typefaces often contain strong visual details, using them throughout an entire article can make the page feel crowded. Pairing a display font with a simpler body font usually creates a better result.</p>
+
+      <h3>5. Monospaced Fonts</h3>
+      <p>Monospaced fonts assign the same horizontal width to every character. This means that a narrow letter and a wide letter occupy equal character spaces.</p>
+      <p>They are commonly used in programming environments, coding tutorials, technical documents, terminal interfaces, and data displays.</p>
+      <p>Popular examples include <span class="ex mono">Courier New</span><span class="ex mono">Consolas</span><span class="ex mono">Monaco</span><span class="ex mono">Source Code Pro</span></p>
+      <p>Monospaced typography is useful when consistent character alignment matters. Developers often prefer these fonts because code becomes easier to scan, compare, and understand.</p>
+
+      <h3>6. Decorative and Fancy Fonts</h3>
+      <p>Decorative fonts are created to provide a distinctive visual appearance. They may include unusual letter shapes, unusual proportions, creative patterns, or artistic details.</p>
+      <p>These fonts are commonly used for logos, social media graphics, gaming usernames, product labels, and promotional materials.</p>
+      <p>Fancy typography can help a design stand out, particularly when the goal is to create a memorable impression. However, decorative styles should be selected carefully because some may reduce readability.</p>
+    </section>
+
+    <section class="card" id="compare">
+      <h2 class="t">Comparison of Different Font Types</h2>
+      <p>Understanding the differences between font categories makes it easier to select a suitable style for your project.</p>
+      <div class="tw">
+        <table>
+          <thead><tr><th>Font Type</th><th>Main Appearance</th><th>Common Uses</th><th>Popular Examples</th></tr></thead>
+          <tbody>
+            <tr><td>Serif</td><td>Small strokes on letters</td><td>Books and articles</td><td class="serif">Georgia, Garamond</td></tr>
+            <tr><td>Sans-Serif</td><td>Clean letter shapes</td><td>Websites and apps</td><td class="sans">Arial, Roboto</td></tr>
+            <tr><td>Script</td><td>Handwritten appearance</td><td>Invitations and branding</td><td class="script">Pacifico, Allura</td></tr>
+            <tr><td>Display</td><td>Bold and distinctive</td><td>Posters and headlines</td><td class="disp">Impact, Anton</td></tr>
+            <tr><td>Monospaced</td><td>Equal character spacing</td><td>Coding and technical text</td><td class="mono">Consolas, Courier New</td></tr>
+            <tr><td>Decorative</td><td>Artistic and unusual</td><td>Logos and graphics</td><td>Various display fonts</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">Each category offers different design possibilities. The best option depends on the message, audience, platform, and visual identity you want to create.</div>
+    </section>
+
+    <section class="card" id="choose">
+      <h2 class="t">How to Choose the Right Font for Your Project</h2>
+      <p>Choosing a font should involve more than selecting the design that looks attractive. You also need to consider how people will read and interact with your content.</p>
+      <p>Start by identifying the purpose of your project. A business report requires a different appearance from a birthday invitation or gaming poster. Think about the message you want to communicate and the impression you want readers to receive.</p>
+      <p>Readability should always be an important consideration. A font may look beautiful in a large heading but become difficult to understand when used in small paragraphs. Before finalizing your choice, test it at different sizes and on different screens.</p>
+      <p>Your audience also matters. Professional websites generally benefit from clear and consistent typography, while creative projects may offer more freedom to experiment with unusual styles.</p>
+      <p>It is also important to maintain consistency. Using too many unrelated fonts can make a design look unorganized. Most projects work well with two complementary font families, although more complex designs may require additional styles.</p>
+    </section>
+
+    <section class="card" id="pairing">
+      <h2 class="t">Best Font Pairing Ideas for Attractive Designs</h2>
+      <p>Font pairing means combining two or more typefaces in a single design. A good combination creates visual contrast while maintaining a consistent appearance.</p>
+      <p>For example, a bold sans-serif font can make an excellent heading, while a simple serif font can provide a comfortable reading experience in the body text.</p>
+      <p>Here are some useful font combinations:</p>
+      <ul class="pairs">
+        <li>Montserrat and Open Sans for modern websites.</li>
+        <li>Playfair Display and Lato for elegant editorial designs.</li>
+        <li>Roboto and Roboto Slab for balanced digital content.</li>
+        <li>Merriweather and Source Sans 3 for readable articles.</li>
+        <li>Bebas Neue and Montserrat for bold promotional graphics.</li>
+        <li>Poppins and Inter for clean digital interfaces.</li>
+      </ul>
+      <p>The goal is to create contrast without making the design confusing. Choosing fonts with complementary characteristics can improve the overall visual hierarchy.</p>
+    </section>
+
+    <section class="card" id="web">
+      <h2 class="t">Popular Fonts for Websites and Digital Content</h2>
+      <p>Website typography needs special attention because visitors use different devices, screen sizes, and browsers. A font that looks attractive on a desktop may appear different on a mobile phone.</p>
+      <p>Roboto is a widely used sans-serif typeface that works well in digital interfaces. Open Sans offers a friendly and straightforward appearance, while Inter was designed with user interfaces and screen readability in mind.</p>
+      <p>Lato and Montserrat are also popular choices for website headings, navigation, and marketing content. For more traditional designs, Georgia and Merriweather can provide a comfortable editorial appearance.</p>
+      <p>When selecting website fonts, consider loading speed, available font weights, language support, and licensing. Web-safe fonts can be convenient, while web font services offer additional design flexibility.</p>
+    </section>
+
+    <section class="card" id="free">
+      <h2 class="t">Where Can You Find Free Fonts?</h2>
+      <p>There are several platforms where designers can explore and download fonts for different creative projects. Google Fonts is a popular resource offering a large collection of open-source font families.</p>
+      <p>Other useful resources include Font Squirrel, DaFont, and Adobe Fonts. Each platform has different collections, licensing conditions, and download options. A <a href="https://letters-free-e107c7.gitlab.io/" target="_blank" rel="noopener">fast and dependable internet connection from </a> makes browsing large font libraries and downloading font files much smoother.</p>
+      <p>Before using a font commercially, check its license carefully. A font that is free for personal projects may require a separate commercial license for business websites, advertising, or product packaging.</p>
+      <p>It is also important to download fonts from trustworthy sources. Avoid suspicious files and review installation instructions before adding new fonts to your computer.</p>
+    </section>
+
+    <section class="card" id="mistakes">
+      <h2 class="t">Common Font Selection Mistakes to Avoid</h2>
+      <p>One common mistake is choosing a decorative font for every part of a design. Although creative typography can make a headline attractive, using the same style for long paragraphs can make reading uncomfortable.</p>
+      <p>Another problem is poor contrast between text and background. Even a highly readable font may become difficult to see when its color blends into the surrounding design.</p>
+      <p>Using too many font families can also damage visual consistency. Instead of combining several unrelated styles, select a small group of complementary typefaces and use them consistently.</p>
+      <p>Ignoring mobile readability is another frequent issue. Website owners should test their typography on smaller screens to ensure that text remains comfortable to read without unnecessary zooming.</p>
+      <p>Finally, never overlook licensing. Always verify whether a font allows the type of personal or commercial use you have planned.</p>
+    </section>
+
+    <section class="card" id="conclusion">
+      <h2 class="t">Conclusion</h2>
+      <p>Understanding the different types of fonts makes it easier to create attractive, readable, and professional designs. From traditional serif and modern sans-serif styles to elegant script, bold display, and practical monospaced fonts, every category offers unique visual possibilities.</p>
+      <p>The best font depends on the purpose of your project, your audience, and the message you want to communicate. By focusing on readability, selecting complementary font combinations, and maintaining consistent typography, you can improve the appearance of websites, documents, advertisements, and social media graphics.</p>
+      <p>Whether you are a beginner learning graphic design or an experienced designer working on professional projects, exploring different font styles can help you develop better visual communication skills. Choose carefully, experiment with combinations, and make typography an important part of your creative process.</p>
+    </section>
+
+    <section class="card faq" id="faq">
+      <h2 class="t">Frequently Asked Questions (FAQs)</h2>
+      <details open><summary>1. What are the main types of fonts?</summary><p>The main font categories include serif, sans-serif, script, display, monospaced, and decorative fonts. Each category has different visual characteristics and is suitable for particular design purposes.</p></details>
+      <details><summary>2. What is the difference between serif and sans-serif fonts?</summary><p>Serif fonts have small decorative strokes at the ends of certain letters, while sans-serif fonts do not. Serif styles often create a traditional appearance, whereas sans-serif styles generally look cleaner and more modern.</p></details>
+      <details><summary>3. Which font type is best for websites?</summary><p>Sans-serif fonts such as Roboto, Open Sans, Arial, and Inter are popular website choices. However, serif fonts can also work well when selected and implemented correctly.</p></details>
+      <details><summary>4. What are script fonts used for?</summary><p>Script fonts imitate handwriting or calligraphy. They are commonly used for invitations, greeting cards, signatures, creative logos, and decorative headings.</p></details>
+      <details><summary>5. Are decorative fonts suitable for professional designs?</summary><p>Yes. Decorative fonts can be useful for logos, advertisements, posters, and headings. However, they should be used carefully because some styles are difficult to read in longer text.</p></details>
+      <details><summary>6. How many fonts should I use in one design?</summary><p>Most simple designs work well with two complementary font families. One can be used for headings and the other for body text. Additional styles should only be introduced when they serve a clear purpose.</p></details>
+      <details><summary>7. Where can I download free fonts?</summary><p>Google Fonts, Font Squirrel, and DaFont are popular places to explore different font collections. Always check the licensing conditions before using downloaded fonts for commercial projects.</p></details>
+      <details><summary>8. Why is font readability important?</summary><p>Readable fonts make information easier to understand and improve the overall user experience. Good typography helps visitors navigate websites, read articles, and recognize important information without unnecessary effort.</p></details>
+    </section>
+  </article>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h2>Typeface Guide</h2>
+        <p>Practical typography advice to help you choose readable, professional and memorable fonts for every project.</p>
+      </div>
+      <div>
+        <h2>Follow us</h2>
+        <div class="social">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.5-3.2h-3.2V8.7c0-.9.4-1.7 1.8-1.7h1.5V4.2S15.5 4 14.3 4c-2.6 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></svg>Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM17.5 6a1 1 0 110 2 1 1 0 010-2z"/></svg>Instagram</a>
+          <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3l-6.6 7.5L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8L2.2 3h6.2l4.3 5.7zm-1 16.2h1.7L7.5 4.7H5.7z"/></svg>X</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Typeface Guide. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
